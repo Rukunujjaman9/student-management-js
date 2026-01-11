@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Data Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="app-header">
+            <h2>Student Management System</h2>
+            <p>Fill the form to add or update student records</p>
+        </div>
+
+        <div class="input-form">
+            <input type="text" id="nameInput" placeholder="Student Full Name">
+            <input type="number" id="ageInput" placeholder="Age">
+            <input type="text" id="gradeInput" placeholder="Grade (e.g. A, B, C)">
+            <button id="actionBtn" onclick="handleSave()">Add Student</button>
+        </div>
+
+        <div class="list-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Grade</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="dataList">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
